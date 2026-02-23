@@ -21,7 +21,7 @@ function createTextTexture(gl) {
   textCtx.font = "bold 320px Arial";
   textCtx.textAlign = "center";
   textCtx.textBaseline = "middle";
-  textCtx.fillText("Magic", textCanvas.width / 2, textCanvas.height / 2);
+  textCtx.fillText("Хакатон", textCanvas.width / 2, textCanvas.height / 2);
 
   textTexture = gl.createTexture();
   gl.bindTexture(gl.TEXTURE_2D, textTexture);
